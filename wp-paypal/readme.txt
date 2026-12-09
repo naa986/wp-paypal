@@ -3,7 +3,7 @@ Contributors: naa986
 Donate link: https://wphowto.net/
 Tags: paypal, checkout, payment, ecommerce
 Requires at least: 5.3
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.2.3.49
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
